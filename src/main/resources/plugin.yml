@@ -1,0 +1,5 @@
+name: TF_MessagesRepo
+version: 0.1
+api-version: '1.21'
+authors: [TiagoFar78]
+main: io.github.tiagofar78.messagesrepo.MessagesRepo
